@@ -100,6 +100,11 @@
 
 <p align="center"><img src="./assets/section-divider.gif" width="100%" alt=""></p>
 
+## 🏅 Certificações
+
+- **AWS Certified Cloud Practitioner** — Amazon Web Services (AWS), emitida em 20/12/2026 e válida até 20/12/2029. [Verificar badge](https://www.credly.com/badges/977b1e60-656c-4c9f-ab81-8a462aa7b8d8/public_url)
+- **AWS re/Start Graduate** — Amazon Web Services (AWS), concluído em 23/10/2026. [Verificar badge](https://www.credly.com/badges/edc0a699-f76d-42cd-b9a8-3d1f4cd9528e/public_url)
+
 **Em equipe:** [InterADS4M / ONG SOS](https://github.com/Matheus-Br09/InterADS4M), com @Matheus-Br09 e equipe, e [Pizzaria Taurus](https://github.com/ConnorOmarley/pizzaria), com [@Fabioshit](https://github.com/Fabioshit).
 
 ## Atividade no GitHub
