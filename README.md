@@ -79,6 +79,12 @@
 </p>
 <p align="center"><sub>Python · MySQL · Docker · Versionamento no GitHub</sub></p>
 
+<p align="center"><strong>Ferramenta de prototipação</strong></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Figma-Dark.svg" width="48" height="48" alt="Figma">
+</p>
+<p align="center"><img src="./assets/badge-figma.svg" alt="Figma"></p>
+
 <p align="center"><img src="./assets/section-divider.gif" width="100%" alt=""></p>
 
 ## 🏅 Certificações
