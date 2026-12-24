@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://www.gitskins.com/api/section/hero?username=connoromarley&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F224454549%3Fu%3Dfbe0589aa907e6339340a9f4a3f15062582a12bf%26v%3D4&v=showcase-hero-1" width="100%" alt="Carlos Alberto — desenvolvedor full-stack. React, Next.js, TypeScript, Node.js, PHP e PostgreSQL." />
+<img src="https://www.gitskins.com/api/section/hero?username=connoromarley&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F224454549%3Fu%3Dfbe0589aa907e6339340a9f4a3f15062582a12bf%26v%3D4&v=showcase-hero-1" width="100%" alt="Carlos Alberto — desenvolvedor full stack júnior. JavaScript, Node.js, PHP e bancos de dados." />
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
   <a href="mailto:alberttcarlosu.u@gmail.com"><strong>Fale comigo ↗</strong></a>
 </p>
 
-<p align="center">Desenvolvedor back-end.<br>Construo sistemas de gestão, agendamento e comércio — da interface ao banco de dados.</p>
+<p align="center">Desenvolvedor Full Stack Júnior.<br>Construo sistemas de gestão, agendamento e comércio — da interface ao banco de dados.</p>
 
 <p align="center">
 <img src="https://www.gitskins.com/api/section/chess?username=connoromarley&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F224454549%3Fu%3Dfbe0589aa907e6339340a9f4a3f15062582a12bf%26v%3D4&v=showcase-chess-2" width="360" alt="Animação decorativa de um tabuleiro de xadrez" />
@@ -43,60 +43,41 @@
 
 ## ⚔️ Tecnologias
 
+### Uso em projetos
+
 <p align="center"><strong>Linguagens</strong></p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" width="48" height="48" alt="JavaScript">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="48" height="48" alt="TypeScript">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg" width="48" height="48" alt="HTML">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" width="48" height="48" alt="CSS">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PHP-Dark.svg" width="48" height="48" alt="PHP">
 </p>
 <p align="center">
   <img src="./assets/badge-javascript.svg" alt="JavaScript">
-  <img src="./assets/badge-typescript.svg" alt="TypeScript">
   <img src="./assets/badge-html.svg" alt="HTML">
   <img src="./assets/badge-css.svg" alt="CSS">
   <img src="./assets/badge-php.svg" alt="PHP">
 </p>
 
-<p align="center"><strong>Frontend &amp; Backend</strong></p>
+<p align="center"><strong>Backend &amp; Banco de dados</strong></p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="48" height="48" alt="React">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NextJS-Dark.svg" width="48" height="48" alt="Next.js">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TailwindCSS-Dark.svg" width="48" height="48" alt="Tailwind CSS">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" width="48" height="48" alt="Node.js">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/ExpressJS-Dark.svg" width="48" height="48" alt="Express">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Laravel-Dark.svg" width="48" height="48" alt="Laravel">
-</p>
-<p align="center"><sub>React · Next.js · Tailwind CSS · Node.js · Express · Laravel</sub></p>
-
-<p align="center"><strong>Banco de dados &amp; Serviços</strong></p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" width="48" height="48" alt="PostgreSQL">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MySQL-Dark.svg" width="48" height="48" alt="MySQL">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/SQLite.svg" width="48" height="48" alt="SQLite">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Supabase-Dark.svg" width="48" height="48" alt="Supabase">
 </p>
-<p align="center"><sub>PostgreSQL · MySQL / MariaDB · SQLite · Supabase</sub></p>
+<p align="center"><sub>Node.js · Express · Laravel · MySQL · SQLite</sub></p>
 
-<p align="center"><img src="./assets/section-divider.gif" width="100%" alt=""></p>
-
-## 🛠️ Ferramentas que uso
+### Estudando agora
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="48" height="48" alt="Python">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" width="48" height="48" alt="Docker">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" width="48" height="48" alt="Git">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg" width="48" height="48" alt="GitHub">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/VSCode-Dark.svg" width="48" height="48" alt="VS Code">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Figma-Dark.svg" width="48" height="48" alt="Figma">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" width="48" height="48" alt="Docker">
 </p>
-<p align="center">
-  <img src="./assets/badge-git.svg" alt="Git">
-  <img src="./assets/badge-github.svg" alt="GitHub">
-  <img src="./assets/badge-vs_code.svg" alt="Visual Studio Code">
-  <img src="./assets/badge-figma.svg" alt="Figma">
-  <img src="./assets/badge-docker.svg" alt="Docker">
-</p>
+<p align="center"><sub>Python · Banco de dados · Docker · Versionamento no GitHub</sub></p>
 
 <p align="center"><img src="./assets/section-divider.gif" width="100%" alt=""></p>
 
