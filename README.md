@@ -77,7 +77,7 @@
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" width="48" height="48" alt="Git">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg" width="48" height="48" alt="GitHub">
 </p>
-<p align="center"><sub>Python · Banco de dados · Docker · Versionamento no GitHub</sub></p>
+<p align="center"><sub>Python · Banco de dados (MySQL) · Docker · Versionamento no GitHub</sub></p>
 
 <p align="center"><img src="./assets/section-divider.gif" width="100%" alt=""></p>
 
